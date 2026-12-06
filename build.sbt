@@ -1,7 +1,7 @@
 name := "walker.p"
 organization := "objektwerks"
 version := "1.0.0"
-scalaVersion := "3.10.1"
+scalaVersion := "3.10.2-RC1"
 mainClass := Some("walker.App")
 libraryDependencies ++= {
   Seq(
